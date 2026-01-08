@@ -1,7 +1,7 @@
 require('dotenv').config();
 const TelegramBot = require('node-telegram-bot-api');
 
-const BOT_TOKEN = process.env.BOT_TOKEN;
+const BOT_TOKEN = "8270395141:AAFtVkR_PervQDGfmWYyxNBeMTEKN_Ti_5c";
 const bot = new TelegramBot(BOT_TOKEN, { polling: true });
 
 const ADMIN_ID = 6489770824;
